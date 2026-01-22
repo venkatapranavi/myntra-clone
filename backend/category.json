@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Men",
+    "subcategory": [
+      "T-Shirts",
+      "Shirts",
+      "Jeans",
+      "Trousers",
+      "Suits",
+      "Activewear"
+    ],
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop",
+    "productId": "680b6d18b233cd8deb9da59b" 
+  },
+  {
+    "name": "Women",
+    "subcategory": [
+      "Summer Dress",
+      "Tops",
+      "Ethnic Wear",
+      "Western Wear",
+      "Activewear"
+    ],
+    "image": "https://media.macphun.com/img/uploads/customer/blog/1541696788/15416985375be473e9a548d0.26570810.jpg?q=85&w=1680",
+    "productId":"680b6dcfb233cd8deb9da59c" 
+  },
+  {
+    "name": "Kids",
+    "subcategory": [
+      "Boys Clothing",
+      "Girls Clothing",
+      "Infants",
+      "Toys",
+      "School Essentials"
+    ],
+    "image": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=500&auto=format&fit=crop",
+    "productId": "680b6debb233cd8deb9da59d" 
+  },
+  {
+    "name": "Beauty",
+    "subcategory": [
+      "Makeup",
+      "Skincare",
+      "Haircare",
+      "Fragrances",
+      "Personal Care"
+    ],
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop",
+    "productId":"680b6dfdb233cd8deb9da59e" 
+  },
+  {
+    "name": "Footwear",
+    "subcategory": [
+      "Casual Shoes",
+      "Formal Shoes",
+      "Sneakers",
+      "Sandals & Floaters",
+      "Sports Shoes",
+      "Flip Flops"
+    ],
+    "image": "https://images.hindustantimes.com/img/2022/12/22/1600x900/istockphoto-1279108197-170667a_1671687926903_1671687937504_1671687937504.jpg",
+    "productId": "680b6e1ab233cd8deb9da59f"
+  },
+  {
+    "name": "Accessories",
+    "subcategory": [
+      "Bags",
+      "Belts",
+      "Wallets",
+      "Watches",
+      "Sunglasses",
+      "Caps & Hats"
+    ],
+    "image": "https://amourvert.com/wp-content/uploads/2025/07/Fashion-Accessories.webp",
+    "productId": "680b6e2fb233cd8deb9da5a0"
+  },
+  {
+    "name": "Home & Living",
+    "subcategory": [
+      "Bed Linen",
+      "Cushions & Pillows",
+      "Decor",
+      "Kitchen Essentials",
+      "Bath Accessories",
+      "Storage"
+    ],
+    "image": "http://www.stevewilliamskitchens.co.uk/wp-content/uploads/2016/07/Excellent-wooden-living-room-design-with-clear-glass-table.jpg",
+    "productId": "680b6e41b233cd8deb9da5a1"
+  }
+]
